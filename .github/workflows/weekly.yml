@@ -27,6 +27,8 @@ jobs:
       - name: Run the job search agent
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
         run: python agent/main.py
 
       - name: Commit updated state and output
